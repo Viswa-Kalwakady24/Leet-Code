@@ -1,17 +1,14 @@
 class Solution:
     def isHappy(self, n: int) -> bool:
-        seen=set()
-        while n!=1:
+        seen = set()
+        while n != 1:
             if n in seen:
-                return  False
+                return False
             seen.add(n)
-            s=0
-            while n>0:
-                digit=n%10
-                s+=digit**2
-                n=n//10
-            n=s
+            s = 0
+            while n > 0:
+                digit = n % 10
+                s += digit**2
+                n = n // 10
+            n = s
         return True
-            
-
-            
